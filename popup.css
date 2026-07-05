@@ -1,0 +1,103 @@
+:root {
+  --background: #f8f9fa;
+  --foreground: #0c0c1d;
+  --card: #ffffff;
+  --primary: #ff00c8;
+  --primary-foreground: #ffffff;
+  --muted-foreground: #606274;
+  --accent: #00ffcc;
+  --destructive: #ff3d00;
+  --border: #dfe6e9;
+  --radius: 0.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0c0c1d;
+    --foreground: #eceff4;
+    --card: #1e1e3f;
+    --muted-foreground: #8085a6;
+    --border: #2e2e5e;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 340px;
+  margin: 0;
+  font-family: Outfit, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--foreground);
+  background: var(--background);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+h1 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+#list {
+  list-style: none;
+  margin: 0;
+  padding: 6px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 10px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 8px;
+  box-shadow: 0px 4px 8px -2px rgba(0, 0, 0, 0.05);
+}
+
+.item-text {
+  flex: 1;
+  font-size: 13px;
+  line-height: 1.4;
+  margin: 0;
+  color: var(--foreground);
+  word-break: break-word;
+  border-left: 3px solid var(--accent);
+  padding-left: 8px;
+}
+
+.delete-btn {
+  flex: none;
+  padding: 4px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--primary-foreground);
+  background: var(--destructive);
+  border: 1px solid var(--destructive);
+  border-radius: calc(var(--radius) - 2px);
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #cc3100;
+  border-color: #cc3100;
+}
+
+.empty {
+  padding: 24px 16px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted-foreground);
+}

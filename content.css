@@ -1,0 +1,26 @@
+/* Injected "Save Highlight?" button. Namespaced to avoid clashing with page CSS. */
+.whs-save-btn {
+  position: absolute;
+  z-index: 2147483647;
+  margin: 0;
+  padding: 6px 12px;
+  font: 500 13px/1 Outfit, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #ffffff;
+  background: #ff00c8; /* primary — pink */
+  border: none;
+  border-radius: 6px;
+  box-shadow: 0px 4px 8px -2px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.whs-save-btn:hover {
+  background: #e400b0;
+}
+
+.whs-save-btn.whs-saved {
+  color: #0c0c1d; /* accent-foreground — dark */
+  background: #00ffcc; /* accent — teal */
+  cursor: default;
+}
